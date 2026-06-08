@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavindra E M — AI/ML Developer & Full-Stack Engineer</title>
+    <meta name="description" content="Portfolio of Kavindra E M, an AI/ML developer and full-stack engineer specializing in edge computing, MERN stack, and machine learning architectures.">
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Load Cormorant Garamond for display, Lora for body, and Space Mono for labels -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Local stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor" aria-hidden="true"></div>
+
+    <!-- Interactive Canvas Background Visuals -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Tactile Film Grain Overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Fixed Top Navigation -->
+    <header class="header">
+        <nav class="nav" aria-label="Main Navigation">
+            <a href="#hero" class="nav-logo" id="nav-logo-link" data-cursor-color="var(--accent-red)">KAVINDRA E M</a>
+            
+            <!-- Desktop menu links -->
+            <div class="nav-links" id="desktop-nav">
+                <a href="#about" class="nav-link" data-cursor-color="var(--accent-red)">ABOUT</a>
+                <a href="#work" class="nav-link" data-cursor-color="var(--accent-blue)">WORK</a>
+                <a href="#experience" class="nav-link" data-cursor-color="var(--accent-green)">EXPERIENCE</a>
+                <a href="#contact" class="nav-link" data-cursor-color="var(--accent-orange)">CONTACT</a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <button class="menu-toggle" id="menu-toggle-btn" aria-expanded="false" aria-controls="mobile-menu-overlay">
+                MENU
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu-overlay" aria-hidden="true">
+        <div class="mobile-menu-links">
+            <a href="#about" class="mobile-nav-link" data-cursor-color="var(--accent-red)">ABOUT</a>
+            <a href="#work" class="mobile-nav-link" data-cursor-color="var(--accent-blue)">WORK</a>
+            <a href="#experience" class="mobile-nav-link" data-cursor-color="var(--accent-green)">EXPERIENCE</a>
+            <a href="#contact" class="mobile-nav-link" data-cursor-color="var(--accent-orange)">CONTACT</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section" aria-label="Introduction">
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">KAVINDRA E M</h1>
+                <p class="hero-subtitle">AI/ML DEVELOPER &amp; FULL-STACK ENGINEER</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section fade-in" aria-label="About Me">
+            <div class="section-container two-column">
+                <div class="column-left">
+                    <div class="profile-image-container">
+                        <img src="profile.jpg" alt="Kavindra E M Profile" class="profile-image">
+                    </div>
+                </div>
+                <div class="column-right">
+                    <h2 class="section-label">01 / ABOUT</h2>
+                    <h3 class="section-display-title">Systems Thinking &amp; Full-Stack Precision</h3>
+                    <p class="bio-text">
+                        Kavindra E M is an AI/ML developer and full-stack engineer building high-performance systems. Currently pursuing his studies in Artificial Intelligence &amp; Machine Learning, he focuses on edge-AI hardware-software integration, deep learning applications, and robust web architectures.
+                    </p>
+                    
+                    <h3 class="skills-heading-label">CORE SKILLS</h3>
+                    <ol class="skills-list">
+                        <li>
+                            <span class="skill-num">01.</span>
+                            <div class="skill-detail">
+                                <span class="skill-title">Deep Learning &amp; Edge AI</span>
+                                <span class="skill-desc">Raspberry Pi hardware-AI prototype development, real-time video analysis on edge devices.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-num">02.</span>
+                            <div class="skill-detail">
+                                <span class="skill-title">Full-Stack Development</span>
+                                <span class="skill-desc">MERN stack (MongoDB, Express.js, React, Node.js), RESTful APIs, frontend/backend integration.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-num">03.</span>
+                            <div class="skill-detail">
+                                <span class="skill-title">Machine Learning &amp; Data Science</span>
+                                <span class="skill-desc">Random Forest, Logistic Regression, Prophet, LSTM networks, Markowitz Mean-Variance optimization.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-num">04.</span>
+                            <div class="skill-detail">
+                                <span class="skill-title">Core Software Engineering</span>
+                                <span class="skill-desc">Data Structures, Object-Oriented Programming (OOP), Database Management Systems (DBMS).</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-num">05.</span>
+                            <div class="skill-detail">
+                                <span class="skill-title">Programming &amp; Tools</span>
+                                <span class="skill-desc">C, C++, Python, Java, SQL, Git, GitHub, VS Code.</span>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="work-section fade-in" aria-label="Selected Projects">
+            <div class="section-container">
+                <h2 class="section-label">02 / WORK</h2>
+                <h3 class="section-display-title">Selected Case Studies</h3>
+                <div class="project-list">
+                    <!-- Project 01 -->
+                    <div class="project-row" tabindex="0" aria-expanded="false" data-cursor-color="var(--accent-red)">
+                        <div class="project-summary">
+                            <span class="project-number">01</span>
+                            <h3 class="project-title">PRISM</h3>
+                            <span class="project-meta">HARASSMENT DETECTION Prototype</span>
+                            <span class="project-year">2025</span>
+                            <span class="project-toggle" aria-hidden="true">+</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-details-inner">
+                                <p class="project-description">
+                                    Developed an AI-powered harassment detection system using Raspberry Pi with integrated camera hardware, enabling real-time video analysis on edge devices. Designed and optimized machine learning models for accurate detection and automated alerting. Delivered a complete hardware–AI prototype, combining embedded systems with deep learning for practical safety applications.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-label">STACK:</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Raspberry Pi</span>
+                                    <span class="tech-tag">Deep Learning</span>
+                                    <span class="tech-tag">Embedded Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 02 -->
+                    <div class="project-row" tabindex="0" aria-expanded="false" data-cursor-color="var(--accent-blue)">
+                        <div class="project-summary">
+                            <span class="project-number">02</span>
+                            <h3 class="project-title">BIO-IMMUNE KIDNEY MONITOR</h3>
+                            <span class="project-meta">WEARABLE HEALTH TECHNOLOGIES</span>
+                            <span class="project-year">2025</span>
+                            <span class="project-toggle" aria-hidden="true">+</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-details-inner">
+                                <p class="project-description">
+                                    Developed a wearable kidney-health monitor integrating bioimpedance spectroscopy and microneedle ISF sensing for fluid-balance and biomarker assessment. Designed multi-frequency impedance hardware and electrochemical creatinine/urea sensors, with real-time signal processing and a mobile dashboard to deliver early alerts for renal dysfunction.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-label">STACK:</span>
+                                    <span class="tech-tag">Bioimpedance Spectroscopy</span>
+                                    <span class="tech-tag">ISF Sensing</span>
+                                    <span class="tech-tag">Signal Processing</span>
+                                    <span class="tech-tag">Wearable Hardware</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 03 -->
+                    <div class="project-row" tabindex="0" aria-expanded="false" data-cursor-color="var(--accent-green)">
+                        <div class="project-summary">
+                            <span class="project-number">03</span>
+                            <h3 class="project-title">FINGUARD AI</h3>
+                            <span class="project-meta">INTELLIGENT FINANCE &amp; PORTFOLIO PLATFORM</span>
+                            <span class="project-year">2026</span>
+                            <span class="project-toggle" aria-hidden="true">+</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-details-inner">
+                                <p class="project-description">
+                                    Built an AI-powered personal finance management system integrating machine learning, data science, and full-stack development for real-time behavioral analytics and investment recommendations. Designed and trained ML models including Random Forest for financial personality detection, Logistic Regression for stress prediction, Prophet/LSTM for expense forecasting, and Markowitz Mean-Variance optimization for portfolio allocation. Delivered a complete React + Spring Boot + Python FastAPI platform with anomaly detection, Monte Carlo retirement simulation, and an interactive analytics dashboard for actionable financial intelligence.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-label">STACK:</span>
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Spring Boot</span>
+                                    <span class="tech-tag">FastAPI</span>
+                                    <span class="tech-tag">LSTM / Prophet</span>
+                                    <span class="tech-tag">Markowitz Optimization</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section fade-in" aria-label="Experience &amp; Education">
+            <div class="section-container">
+                <h2 class="section-label">03 / EXPERIENCE</h2>
+                <h3 class="section-display-title">Academic &amp; Professional Timeline</h3>
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year">2024 — 2028</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">AIML Engineering (B.E.)</h3>
+                            <p class="timeline-org">Sri Eshwar College of Engineering — CGPA: 8.9 (III sem)</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">MERN Stack Development Intern</h3>
+                            <p class="timeline-org">Educentro, Trichy</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">AR/VR Developer (Internship Offer)</h3>
+                            <p class="timeline-org">AVLF Company (Secured via CICADA'25 Hackathon)</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year">2024 — 2026</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">Hackathons &amp; Academic Honors</h3>
+                            <p class="timeline-org">Department Topper | 3rd Place BioAIHack 2k26 | 5th Place PEC Hacks 3.0 | SIH Shortlisted</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section fade-in" aria-label="Contact Information">
+            <div class="section-container">
+                <h2 class="section-label">04 / CONTACT</h2>
+                <h3 class="section-display-title">Let's Connect</h3>
+                <div class="contact-content">
+                    <p class="contact-status">Currently open to opportunities.</p>
+                    <div class="contact-links">
+                        <a href="mailto:kavindra.em2024aiml@sece.ac.in" class="contact-link-item" data-cursor-color="var(--accent-red)">EMAIL: kavindra.em2024aiml@sece.ac.in</a>
+                        <a href="https://linkedin.com/in/kavindra-em" target="_blank" rel="noopener noreferrer" class="contact-link-item" data-cursor-color="var(--accent-blue)">LINKEDIN: linkedin.com/in/kavindra-em</a>
+                        <a href="https://github.com/kavindraem" target="_blank" rel="noopener noreferrer" class="contact-link-item" data-cursor-color="var(--accent-purple)">GITHUB: github.com/kavindraem</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 KAVINDRA E M. Built with precision.</p>
+    </footer>
+
+    <!-- JavaScript logic -->
+    <script src="index.js"></script>
+</body>
+</html>

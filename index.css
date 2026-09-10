@@ -11,11 +11,12 @@
     --accent-color: #C62828;   /* Swiss Red - used ONLY on hover states */
     
     /* Curated Swiss/Bauhaus Accent Colors */
-    --accent-red: #C62828;     
-    --accent-blue: #1565C0;    
-    --accent-green: #2E7D32;   
-    --accent-orange: #EF6C00;  
-    --accent-purple: #6A1B9A;  
+    --accent-red: #C62828;
+    --accent-blue: #1565C0;
+    --accent-green: #2E7D32;
+    --accent-orange: #EF6C00;
+    --accent-purple: #6A1B9A;
+    --accent-teal: #00838F;
     
     /* Typography */
     --font-display: 'Cormorant Garamond', Georgia, serif;
@@ -169,7 +170,8 @@ a, button, [role="button"], .project-row {
 #about { animation-delay: 200ms; }
 #work { animation-delay: 300ms; }
 #experience { animation-delay: 400ms; }
-#contact { animation-delay: 500ms; }
+#credentials { animation-delay: 500ms; }
+#contact { animation-delay: 600ms; }
 
 /* 
    ==========================================================================
@@ -297,6 +299,9 @@ a, button, [role="button"], .project-row {
 .nav-links .nav-link:nth-child(4):hover { color: var(--accent-orange); }
 .nav-links .nav-link:nth-child(4)::after { background-color: var(--accent-orange); }
 
+.nav-links .nav-link:nth-child(5):hover { color: var(--accent-purple); }
+.nav-links .nav-link:nth-child(5)::after { background-color: var(--accent-purple); }
+
 /* Mobile Menu Button - default hidden on desktop */
 .menu-toggle {
     display: none;
@@ -367,9 +372,14 @@ a, button, [role="button"], .project-row {
     color: var(--accent-green); 
 }
 
-.mobile-menu-links .mobile-nav-link:nth-child(4):active, 
-.mobile-menu-links .mobile-nav-link:nth-child(4):hover { 
-    color: var(--accent-orange); 
+.mobile-menu-links .mobile-nav-link:nth-child(4):active,
+.mobile-menu-links .mobile-nav-link:nth-child(4):hover {
+    color: var(--accent-orange);
+}
+
+.mobile-menu-links .mobile-nav-link:nth-child(5):active,
+.mobile-menu-links .mobile-nav-link:nth-child(5):hover {
+    color: var(--accent-purple);
 }
 
 /* 
@@ -440,6 +450,21 @@ a, button, [role="button"], .project-row {
     font-size: 24px;
     line-height: 1.6;
     color: var(--text-color);
+}
+
+/* Sub-heading label shared by About "CORE SKILLS" and Credentials columns */
+.skills-heading-label {
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin: 2.5rem 0 1rem;
+    color: var(--text-color);
+}
+
+.skills-heading-label:first-child {
+    margin-top: 0;
 }
 
 .skills-list {
@@ -582,6 +607,21 @@ a, button, [role="button"], .project-row {
     margin-bottom: 1.5rem;
 }
 
+/* Live project link (e.g. deployed demo) */
+.project-live-link {
+    display: inline-block;
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: inherit;
+    text-decoration: none;
+    padding-bottom: 2px;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid currentColor;
+}
+
 .project-tech {
     display: flex;
     align-items: center;
@@ -612,10 +652,10 @@ a, button, [role="button"], .project-row {
     }
     
     .project-row:hover .project-details {
-        max-height: 500px;
+        max-height: 1000px;
         opacity: 1;
     }
-    
+
     .project-row:hover .project-toggle {
         transform: rotate(45deg);
     }
@@ -628,7 +668,7 @@ a, button, [role="button"], .project-row {
 }
 
 .project-row.expanded .project-details {
-    max-height: 500px;
+    max-height: 1000px;
     opacity: 1;
 }
 
@@ -698,10 +738,70 @@ a, button, [role="button"], .project-row {
     color: var(--accent-green);
 }
 
-/* 
+/* Project 4 (Orange) */
+@media (hover: hover) {
+    .project-row:nth-child(4):hover .project-number,
+    .project-row:nth-child(4):hover .project-toggle {
+        color: var(--accent-orange);
+    }
+    .project-row:nth-child(4):hover .tech-tag {
+        border-color: var(--accent-orange);
+        color: var(--accent-orange);
+    }
+}
+.project-row:nth-child(4).expanded .project-number,
+.project-row:nth-child(4).expanded .project-toggle {
+    color: var(--accent-orange);
+}
+.project-row:nth-child(4).expanded .tech-tag {
+    border-color: var(--accent-orange);
+    color: var(--accent-orange);
+}
+
+/* Project 5 (Purple) */
+@media (hover: hover) {
+    .project-row:nth-child(5):hover .project-number,
+    .project-row:nth-child(5):hover .project-toggle {
+        color: var(--accent-purple);
+    }
+    .project-row:nth-child(5):hover .tech-tag {
+        border-color: var(--accent-purple);
+        color: var(--accent-purple);
+    }
+}
+.project-row:nth-child(5).expanded .project-number,
+.project-row:nth-child(5).expanded .project-toggle {
+    color: var(--accent-purple);
+}
+.project-row:nth-child(5).expanded .tech-tag {
+    border-color: var(--accent-purple);
+    color: var(--accent-purple);
+}
+
+/* Project 6 (Teal) */
+@media (hover: hover) {
+    .project-row:nth-child(6):hover .project-number,
+    .project-row:nth-child(6):hover .project-toggle {
+        color: var(--accent-teal);
+    }
+    .project-row:nth-child(6):hover .tech-tag {
+        border-color: var(--accent-teal);
+        color: var(--accent-teal);
+    }
+}
+.project-row:nth-child(6).expanded .project-number,
+.project-row:nth-child(6).expanded .project-toggle {
+    color: var(--accent-teal);
+}
+.project-row:nth-child(6).expanded .tech-tag {
+    border-color: var(--accent-teal);
+    color: var(--accent-teal);
+}
+
+/*
    ==========================================================================
    Experience Section (Pure Typographic Timeline)
-   ========================================================================== 
+   ==========================================================================
 */
 
 .timeline {
@@ -747,10 +847,124 @@ a, button, [role="button"], .project-row {
     opacity: 0.8;
 }
 
-/* 
+/*
+   ==========================================================================
+   Credentials Section (Certifications & Coding Profiles)
+   ==========================================================================
+*/
+
+.credentials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+}
+
+/* Certifications list */
+.cert-list {
+    list-style: none;
+}
+
+.cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1.3rem 0;
+    border-bottom: 1px solid rgba(26, 26, 26, 0.15);
+}
+
+.cert-item:last-child {
+    border-bottom: none;
+}
+
+.cert-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.cert-name {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.cert-issuer {
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-top: 0.25rem;
+}
+
+.cert-year {
+    font-family: var(--font-label);
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* Coding profiles */
+.coding-list {
+    list-style: none;
+}
+
+.coding-item {
+    padding: 1.8rem 0;
+    border-bottom: 1px solid rgba(26, 26, 26, 0.15);
+}
+
+.coding-item:first-child {
+    padding-top: 0;
+}
+
+.coding-item:last-child {
+    border-bottom: none;
+}
+
+.coding-platform {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+
+.coding-figure {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.coding-stat {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.coding-desc {
+    font-family: var(--font-body);
+    font-size: 15px;
+    opacity: 0.8;
+}
+
+.coding-list .coding-item:nth-child(1) .coding-stat {
+    color: var(--accent-orange);
+}
+
+.coding-list .coding-item:nth-child(2) .coding-stat {
+    color: var(--accent-green);
+}
+
+/*
    ==========================================================================
    Contact Section
-   ========================================================================== 
+   ==========================================================================
 */
 
 .contact-content {
@@ -949,6 +1163,16 @@ a, button, [role="button"], .project-row {
 
     .timeline-role {
         font-size: 18px;
+    }
+
+    /* Credentials stack to single column */
+    .credentials-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .coding-stat {
+        font-size: 2.5rem;
     }
 
     /* Contact & Status adjustments */
